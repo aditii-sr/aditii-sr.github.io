@@ -164,7 +164,7 @@ em{font-family:var(--serif);font-style:italic;color:var(--sky)}
 
 /* contact */
 .contact{min-height:90vh;display:flex;align-items:center;text-align:center;background:radial-gradient(50% 50% at 50% 60%,#1A2766,var(--night) 75%)}
-.contact .wrap{width:100%}
+.contact .wrap{width:100%;position:relative;z-index:2}
 .contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,8vw,7rem);line-height:.98;margin:1.4rem auto 2.4rem;max-width:12ch}
 .contact .label{justify-content:center}
 .contact .btns{justify-content:center}
@@ -178,7 +178,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 @media (max-width:900px){
   .links a.hide{display:none}
-  .portrait{right:50%;transform:translateX(50%);height:50vh;bottom:auto;top:78px}
+  .portrait{right:0;left:0;display:flex;justify-content:center;height:50vh;bottom:auto;top:78px}
   .hero .wrap{padding-top:54vh}
   .glow{right:-10%;top:12%;width:360px;height:360px}
   .f1{width:96px;height:138px;right:auto;left:3%;top:30%}
@@ -195,7 +195,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   .dialwrap{max-width:380px;margin:0 auto}
   .work-head{flex-direction:column;align-items:flex-start}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+body.calm *,body.calm *::before,body.calm *::after{animation:none!important;transition:none!important}
+body.calm .rv{opacity:1;transform:none}
+/* ambient motion */
+@keyframes bob1{0%,100%{transform:perspective(900px) rotateY(18deg) rotateZ(-4deg) translateY(0)}50%{transform:perspective(900px) rotateY(10deg) rotateZ(-2deg) translateY(-22px)}}
+@keyframes bob2{0%,100%{transform:perspective(900px) rotateY(-20deg) rotateZ(3deg) translateY(0)}50%{transform:perspective(900px) rotateY(-12deg) rotateZ(1deg) translateY(18px)}}
+@keyframes pulse{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}
+@keyframes drift{0%{background-position:0% 0%}100%{background-position:100% 100%}}
+@keyframes rise{from{opacity:0;transform:translateY(40px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes kb{0%{transform:scale(1.04)}100%{transform:scale(1.16) translate(-2%,-2%)}}
+@keyframes shimmer{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.f1{animation:bob1 7s ease-in-out infinite}
+.f2{animation:bob2 8s ease-in-out infinite}
+.glow{animation:pulse 6s ease-in-out infinite}
+.hero{background-size:180% 180%;animation:drift 18s ease-in-out infinite alternate}
+.hero .wrap>*{opacity:0;animation:rise 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .wrap>*:nth-child(1){animation-delay:.2s}.hero .wrap>*:nth-child(2){animation-delay:.4s}.hero .wrap>*:nth-child(3){animation-delay:.65s}.hero .wrap>*:nth-child(4){animation-delay:.85s}
+.portrait{opacity:0;animation:rise 1.4s .1s cubic-bezier(.2,.7,.2,1) forwards}
+.archcard{animation:floaty 7s ease-in-out infinite}
+.arch img{animation:kb 16s ease-in-out infinite alternate}
+.big{background:linear-gradient(100deg,#fff 20%,#9DB6FF 40%,#fff 60%,#5E7BE0 80%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;animation:shimmer 6s linear infinite}
+.ring::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px dashed rgba(13,18,51,.25);animation:spin 40s linear infinite}
+.contact h2 em{background:linear-gradient(100deg,#8FB0FF,#E3EBFF,#8FB0FF);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 5s linear infinite}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.5;pointer-events:none;animation:floaty 9s ease-in-out infinite}
+.contact{position:relative;overflow:hidden}
+.calmbtn{background:none;border:0;color:var(--fog);font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;cursor:pointer;text-decoration:underline}
+.rv{transform:translateY(40px) scale(.97)}
 </style>
 </head>
 <body>
@@ -349,6 +376,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 </section>
 
 <section class="contact" id="contact">
+  <div class="orb" style="width:340px;height:340px;background:#3F5BD6;left:8%;top:20%" aria-hidden="true"></div>
+  <div class="orb" style="width:280px;height:280px;background:#8FB0FF;right:10%;bottom:15%;animation-delay:-4s" aria-hidden="true"></div>
   <div class="wrap">
     <p class="label">Contact</p>
     <h2>Have an idea? <em>Let's build it calmly.</em></h2>
@@ -362,11 +391,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   </div>
 </section>
 
-<footer><div class="wrap"><span>© 2026 Aditi Singh · Bengaluru</span><span>Instagram numbers as of 23 December 2026</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Aditi Singh · Bengaluru</span><button class="calmbtn" id="calm" type="button">Turn motion off</button><span>Instagram numbers as of 23 December 2026</span></div></footer>
 
 <script>
 (function(){
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let reduce = false; try{ reduce = localStorage.getItem('calm')==='1' }catch(e){}
+if(reduce) document.body.classList.add('calm');
+const calmBtn=document.getElementById('calm'); if(calmBtn){calmBtn.textContent=reduce?'Turn motion on':'Turn motion off'; calmBtn.onclick=()=>{try{localStorage.setItem('calm',reduce?'0':'1')}catch(e){} location.reload()}}
 const nav = document.getElementById('nav');
 addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
 
@@ -475,6 +506,43 @@ function show(i){const s=stops[i];
   stopEl.innerHTML=`<p class="where">${s.w}</p><h3>${s.t}</h3><p>${s.p}</p>`;
 }
 show(stops.length-1);
+
+// hero parallax: portrait + cards follow mouse and scroll
+const por=document.querySelector('.portrait img'), glow=document.querySelector('.glow');
+let mx=0,my=0;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5; my=e.clientY/innerHeight-.5},{passive:true});
+function para(){ if(!reduce){ const sy=scrollY;
+  if(sy<innerHeight*1.2){ por.style.transform=`translate(${mx*-18}px,${sy*.12+my*-10}px)`; glow.style.translate=`${mx*40}px ${my*40+sy*.2}px`; } }
+  requestAnimationFrame(para)}
+para();
+
+// scroll-linked: arch card and about photo drift
+const arc=document.querySelector('.archcard'), ab=document.querySelector('.arch');
+addEventListener('scroll',()=>{ if(reduce) return;
+  const r1=arc.getBoundingClientRect(); const k1=(r1.top+r1.height/2-innerHeight/2)/innerHeight; arc.style.translate=`0 ${k1*-60}px`; arc.style.rotate=`${k1*4}deg`;
+  const r2=ab.getBoundingClientRect(); const k2=(r2.top+r2.height/2-innerHeight/2)/innerHeight; ab.style.translate=`0 ${k2*-50}px`;
+  document.querySelectorAll('.num').forEach((n,i)=>{const r=n.getBoundingClientRect(); const k=(r.top-innerHeight/2)/innerHeight; n.style.translate=`${(i%2?1:-1)*k*30}px 0`});
+},{passive:true});
+
+// carousel autoplay when visible, pauses on interaction
+let auto=null, userTouched=false;
+const startAuto=()=>{ if(reduce||auto||userTouched) return; auto=setInterval(()=>{
+  if(track.scrollLeft+track.clientWidth>=track.scrollWidth-10) track.scrollTo({left:0,behavior:'smooth'}); else track.scrollBy({left:step(),behavior:'smooth'})},3200)};
+const stopAuto=()=>{clearInterval(auto);auto=null};
+['pointerdown','wheel','touchstart'].forEach(ev=>track.addEventListener(ev,()=>{userTouched=true;stopAuto()},{passive:true}));
+document.querySelectorAll('.arrows button').forEach(b=>b.addEventListener('click',()=>{userTouched=true;stopAuto()}));
+new IntersectionObserver(es=>{es[0].isIntersecting?startAuto():stopAuto()},{threshold:.4}).observe(track);
+
+// bubbles: keep them alive with gentle nudges and a cursor push
+setInterval(()=>{ if(reduce||!started) return; for(let i=0;i<4;i++){const b=B[Math.floor(Math.random()*B.length)]; if(!b.drag){b.vy-=6+Math.random()*6; b.vx+=(Math.random()-.5)*8}} },1400);
+pit.addEventListener('pointermove',e=>{ if(cur||reduce) return; const r=pit.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+  for(const b of B){const dx=b.x-x, dy=b.y-y, d=Math.hypot(dx,dy); if(d<b.r+40){b.vx+=dx/d*2.2; b.vy+=dy/d*2.2}} });
+
+// dial: cycle through years on its own until someone picks one
+let di=stops.length-1, dialPicked=false, dialTimer=null;
+yb.addEventListener('click',()=>{dialPicked=true;clearInterval(dialTimer)});
+dial.addEventListener('click',()=>{dialPicked=true;clearInterval(dialTimer)});
+new IntersectionObserver(es=>{ if(es[0].isIntersecting&&!dialPicked&&!reduce&&!dialTimer){ dialTimer=setInterval(()=>{di=(di+1)%stops.length; show(di)},3600)} else if(!es[0].isIntersecting){clearInterval(dialTimer);dialTimer=null} },{threshold:.4}).observe(document.getElementById('journey'));
 })();
 </script>
 </body>
