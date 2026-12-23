@@ -3,139 +3,479 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aditi Singh | Content, social media and programs</title>
-<meta name="description" content="Aditi Singh: three years in edtech, a Valorant reel page with 5M+ views, and paid work for MSI and Medal.">
-<link rel="stylesheet" href="style.css">
+<title>Aditi Singh | Reels, social media and programs</title>
+<meta name="description" content="Aditi Singh makes reels people watch and runs programs people finish. 5.2M views on Instagram, three years in edtech, based in Bengaluru.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#060816; --navy:#0C1230; --deep:#121A45; --line:rgba(190,205,255,.14);
+  --sky:#8FB0FF; --ice:#C9D8FF; --fog:#9AA3C7; --white:#F2F4FB;
+  --paper:#EEF0F5; --ink:#0D1233;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--white);font-family:var(--sans);font-weight:300;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.label{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fog);display:flex;align-items:center;gap:.6rem}
+.label::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sky);box-shadow:0 0 12px var(--sky)}
+.serif{font-family:var(--serif);font-weight:400}
+em{font-family:var(--serif);font-style:italic;color:var(--sky)}
+:focus-visible{outline:2px solid var(--sky);outline-offset:4px;border-radius:6px}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s, backdrop-filter .4s}
+.nav.solid{background:rgba(6,8,22,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font-family:var(--serif);font-size:1.7rem;text-decoration:none}
+.logo span{color:var(--sky)}
+.links a{font-size:.85rem;text-decoration:none;color:var(--fog);margin-left:1.6rem;transition:color .2s}
+.links a:hover{color:var(--white)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden;
+  background:radial-gradient(70% 60% at 62% 38%,#1B2A73 0%,#0C1230 45%,var(--night) 100%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--night));pointer-events:none;z-index:4}
+.hero .wrap{position:relative;width:100%;padding-bottom:9vh;z-index:5}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,7vw,6.4rem);line-height:.98;letter-spacing:-.01em;margin:1.2rem 0 1.4rem;max-width:11ch}
+.hero p.lede{max-width:40ch;color:var(--fog);font-size:1.05rem;margin:0 0 2rem}
+.portrait{position:absolute;right:9%;bottom:0;height:74vh;max-height:720px;z-index:3;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+.portrait img{height:100%;width:auto;object-fit:contain;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
+.glow{position:absolute;right:11%;top:20%;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(110,150,255,.45),transparent 65%);filter:blur(10px);z-index:1}
+.float{position:absolute;z-index:2;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);border:1px solid var(--line);background:#000}
+.float video{width:100%;height:100%;object-fit:cover}
+.f1{width:190px;height:272px;right:38%;top:44%;transform:perspective(900px) rotateY(18deg) rotateZ(-4deg)}
+.f2{width:200px;height:286px;right:3%;top:16%;transform:perspective(900px) rotateY(-20deg) rotateZ(3deg)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.4rem;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:.9rem;font-weight:500;transition:all .25s}
+.btn.solid{background:var(--white);color:var(--ink);border-color:var(--white)}
+.btn.solid:hover{background:var(--sky);border-color:var(--sky)}
+.btn:hover{border-color:var(--sky)}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.scroll-hint{position:absolute;right:28px;bottom:28px;z-index:6;font-family:var(--mono);font-size:.7rem;color:var(--fog);letter-spacing:.14em}
+
+/* numbers */
+.numbers{position:relative;padding:18vh 0 14vh;background:var(--night)}
+.numgrid{display:grid;grid-template-columns:1fr minmax(280px,380px) 1fr;gap:3rem;align-items:center}
+.num{margin:2.4rem 0}
+.num b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(3rem,6vw,5.2rem);line-height:1;color:var(--white)}
+.num span{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fog);display:block;margin-top:.6rem;max-width:24ch}
+.right .num{text-align:right}.right .num span{margin-left:auto}
+.archcard{aspect-ratio:3/4.4;border-radius:999px 999px 28px 28px;padding:3.2rem 2.2rem 2.2rem;
+  background:linear-gradient(170deg,#C9D8FF 0%,#7EA0FF 48%,#2D47C5 100%);color:var(--ink);display:flex;flex-direction:column;justify-content:center;
+  box-shadow:0 40px 120px rgba(80,120,255,.35)}
+.archcard .label{color:#2A3473}.archcard .label::before{background:#2A3473;box-shadow:none}
+.archcard h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,3.4vw,3rem);line-height:1.02;margin:1rem 0 1.4rem}
+.archcard p{font-size:.9rem;color:#1E2660;margin:0 0 1.6rem}
+.sig{font-family:var(--serif);font-style:italic;font-size:2rem;color:#101A55}
+
+/* about */
+.about{padding:16vh 0;background:linear-gradient(160deg,#AFC6FF 0%,#6E8FF2 45%,#2B3FA8 100%);color:var(--ink);position:relative;overflow:hidden}
+.about .grid{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:5rem;align-items:center}
+.arch{aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;background:#3F5BD6;box-shadow:0 40px 100px rgba(10,20,80,.45)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.about .label{color:#1D2A6B}.about .label::before{background:#1D2A6B;box-shadow:none}
+.about h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.4vw,3.8rem);line-height:1.05;margin:1.2rem 0 2rem}
+.about h2 em{color:#F3F6FF}
+.about p{max-width:58ch;color:#14205A;font-weight:400}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.4rem;border-top:1px solid rgba(13,18,51,.2);padding-top:1.4rem}
+.facts div{font-size:.9rem;color:#14205A}
+.facts span{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#2A3473;margin-bottom:.3rem}
+
+/* work carousel */
+.work{padding:16vh 0 12vh;background:var(--night);overflow:hidden}
+.work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem}
+.work h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,5vw,4.4rem);line-height:1;margin:1rem 0 0}
+.counter{font-family:var(--mono);color:var(--fog);font-size:.8rem}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--white);font-size:1.1rem;cursor:pointer;margin-left:.5rem}
+.arrows button:hover{border-color:var(--sky)}
+.track{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:30px max(28px,calc((100vw - 1240px)/2 + 28px)) 50px;scrollbar-width:none;perspective:1400px}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 auto;width:300px;height:470px;scroll-snap-align:center;border-radius:20px;overflow:hidden;position:relative;border:1px solid var(--line);
+  background:var(--deep);text-decoration:none;transition:transform .5s cubic-bezier(.2,.7,.2,1), opacity .5s;transform-style:preserve-3d}
+.card video,.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .cap{position:absolute;left:0;right:0;bottom:0;padding:5rem 1.3rem 1.3rem;background:linear-gradient(transparent,rgba(4,6,20,.92));pointer-events:none}
+.card .cap .label{font-size:.62rem}
+.card .cap h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.05;margin:.5rem 0 0}
+.card.text{width:380px;padding:2rem;display:flex;flex-direction:column;justify-content:space-between;
+  background:linear-gradient(160deg,#19235A,#0C1230 70%)}
+.card.text h3{font-family:var(--serif);font-weight:400;font-size:2.2rem;line-height:1.02;margin:1rem 0}
+.card.text p{color:var(--fog);font-size:.92rem;margin:0}
+.card.text .go{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;color:var(--sky);text-transform:uppercase}
+.card.text:hover{border-color:var(--sky)}
+.card .play{position:absolute;top:14px;right:14px;z-index:2;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.35);color:#fff;cursor:pointer;backdrop-filter:blur(6px)}
+
+/* stack */
+.stack{background:var(--paper);color:var(--ink);padding:14vh 0 0;position:relative}
+.stack .label{color:#59608A}.stack .label::before{background:#3F5BD6;box-shadow:none}
+.stack-head{display:flex;justify-content:space-between;gap:2rem;align-items:flex-start;flex-wrap:wrap}
+.stack h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,5.4vw,4.8rem);line-height:1;margin:1rem 0 0}
+.stack h2 em{color:#3F5BD6}
+.legend{font-family:var(--mono);font-size:.7rem;color:#59608A;line-height:2}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.5rem;vertical-align:-1px}
+.pit{position:relative;height:560px;margin-top:2rem;overflow:hidden;touch-action:pan-y}
+.bub{position:absolute;left:0;top:0;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;
+  font-size:.78rem;font-weight:500;line-height:1.15;padding:10px;cursor:grab;user-select:none;-webkit-user-select:none;will-change:transform}
+.bub.c{background:#BCD0FF;color:#13205E}
+.bub.p{background:#1A2257;color:#E6EBFF}
+.bub.g{background:#7E9BF2;color:#0D1233}
+.bub:active{cursor:grabbing}
+.pit-hint{position:absolute;right:28px;top:18px;font-family:var(--mono);font-size:.68rem;color:#59608A;letter-spacing:.12em}
+
+/* journey */
+.journey{padding:16vh 0;background:linear-gradient(180deg,#A9C0FA 0%,#6F8EEB 100%);color:var(--ink);overflow:hidden}
+.journey .grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.dialwrap{position:relative;aspect-ratio:1;max-width:520px}
+.dial{position:absolute;inset:0;border-radius:50%;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.ring{position:absolute;inset:14%;border-radius:50%;border:1.5px solid rgba(255,255,255,.85);box-shadow:0 0 60px rgba(255,255,255,.35) inset}
+.tick{position:absolute;left:50%;top:50%;font-family:var(--mono);font-size:.78rem;color:#0D1233;background:none;border:0;cursor:pointer;padding:.4rem .6rem;border-radius:999px}
+.tick.on{background:#0D1233;color:#fff}
+.year{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:clamp(3.4rem,7vw,5.4rem);color:#0D1233;pointer-events:none}
+.journey .label{color:#1D2A6B}.journey .label::before{background:#1D2A6B;box-shadow:none}
+.journey h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.8vw,4rem);line-height:1.02;margin:1rem 0 2rem}
+.journey h2 em{color:#fff}
+.stop{min-height:220px}
+.stop h3{font-family:var(--serif);font-weight:400;font-size:2rem;margin:0 0 .6rem;line-height:1.1}
+.stop .where{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#1D2A6B}
+.stop p{color:#14205A;font-weight:400;max-width:48ch}
+
+/* proof */
+.proof{padding:18vh 0;background:radial-gradient(60% 60% at 30% 40%,#18215A,var(--night) 70%)}
+.proof .grid{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:end}
+.proof h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4vw,3.4rem);margin:1rem 0 0}
+.big{font-family:var(--serif);font-size:clamp(7rem,20vw,17rem);line-height:.85;letter-spacing:-.02em;margin-top:2rem;
+  background:linear-gradient(180deg,#fff 30%,#5E7BE0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big-cap{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fog);margin-top:1rem}
+.plist{list-style:none;margin:0;padding:0}
+.plist li{display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--line);padding:1.1rem 0;align-items:baseline}
+.plist li b{font-family:var(--serif);font-weight:400;font-size:2rem;color:var(--white);white-space:nowrap}
+.plist li span{color:var(--fog);font-size:.9rem;text-align:right}
+
+/* ai strip */
+.ai{padding:12vh 0;border-top:1px solid var(--line)}
+.ai .grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem}
+.ai h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.6vw,3rem);line-height:1.05;margin:1rem 0}
+.ai p,.ai li{color:var(--fog)}
+.ai ul{padding-left:1.1rem;margin:0}
+.ai li{margin-bottom:.6rem}
+
+/* contact */
+.contact{min-height:90vh;display:flex;align-items:center;text-align:center;background:radial-gradient(50% 50% at 50% 60%,#1A2766,var(--night) 75%)}
+.contact .wrap{width:100%}
+.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,8vw,7rem);line-height:.98;margin:1.4rem auto 2.4rem;max-width:12ch}
+.contact .label{justify-content:center}
+.contact .btns{justify-content:center}
+.mail{display:block;font-family:var(--serif);font-size:clamp(1.3rem,2.6vw,2rem);margin:0 auto 2rem;text-decoration:none;color:var(--ice)}
+footer{border-top:1px solid var(--line);padding:2rem 0;font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;color:var(--fog)}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease, transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .links a.hide{display:none}
+  .portrait{right:50%;transform:translateX(50%);height:50vh;bottom:auto;top:78px}
+  .hero .wrap{padding-top:54vh}
+  .glow{right:-10%;top:12%;width:360px;height:360px}
+  .f1{width:96px;height:138px;right:auto;left:3%;top:30%}
+  .f2{width:100px;height:144px;top:14%;right:3%}
+  .hero h1{font-size:3rem}
+  .numgrid,.about .grid,.journey .grid,.proof .grid,.ai .grid{grid-template-columns:1fr;gap:2.4rem}
+  .right .num{text-align:left}.right .num span{margin-left:0}
+  .num{margin:1.2rem 0}
+  .archcard{max-width:340px;margin:0 auto}
+  .arch{max-width:340px}
+  .facts{grid-template-columns:1fr 1fr}
+  .card{width:240px;height:400px}.card.text{width:290px}
+  .pit{height:620px}
+  .dialwrap{max-width:380px;margin:0 auto}
+  .work-head{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-<div class="wrap">
-<nav class="nav" aria-label="Main">
-  <a class="me" href="index.html">Aditi Singh</a>
-  <span><a href="index.html#work">Work</a><a class="hide-sm" href="index.html#about">About</a><a href="index.html#contact">Contact</a></span>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">aditi<span>.</span></a>
+    <div class="links"><a href="#about" class="hide">About</a><a href="#work">Work</a><a href="#stack" class="hide">Skills</a><a href="#journey" class="hide">Journey</a><a href="#contact">Contact</a></div>
+  </div>
 </nav>
 
-<section class="hero">
-  <div>
-    <p class="name">Aditi Singh</p>
-    <p class="role">reels, social media and programs, Bengaluru</p>
-    <h1>I make reels people watch and run programs people finish.</h1>
-    <p class="lede">Three years in edtech, taking learners from a first call to their first week in a program. On the side I grew a Valorant page to 5.2M views and made brand reels for MSI, Medal and Lethal Black.</p>
+<header class="hero" id="top">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="float f1" aria-hidden="true"><video src="video/reel-chair.mp4" poster="img/reel-chair.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+  <div class="float f2" aria-hidden="true"><video src="video/reel-2-2m.mp4" poster="img/reel-2-2m.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+  <div class="portrait"><img src="cut/aditi.webp" alt="Aditi Singh"></div>
+  <div class="wrap">
+    <p class="label">Aditi Singh · Bengaluru</p>
+    <h1>Reels people watch. <em>Programs</em> people finish.</h1>
+    <p class="lede">Content creator, social media and program person. 5.2M views on my Instagram reels, and three years guiding learners in edtech.</p>
+    <div class="btns"><a class="btn solid" href="#work">See my work</a><a class="btn" href="#contact">Say hello</a></div>
+  </div>
+  <span class="scroll-hint" aria-hidden="true">SCROLL ↓</span>
+</header>
+
+<section class="numbers" aria-label="Highlights">
+  <div class="wrap numgrid">
+    <div class="left">
+      <div class="num rv"><b data-count="5.2" data-suffix="M">5.2M</b><span>Total views across 36 Instagram reels</span></div>
+      <div class="num rv"><b data-count="100" data-suffix="+">100+</b><span>Learners I looked after, first call to first week</span></div>
+    </div>
+    <div class="archcard rv">
+      <p class="label">What I do</p>
+      <h2>Content that earns real reach</h2>
+      <p>Reels built around one honest moment. Programs built around the person on the other side. Both measured, both improved.</p>
+      <span class="sig">Aditi</span>
+    </div>
+    <div class="right">
+      <div class="num rv"><b data-count="2.2" data-suffix="M">2.2M</b><span>Views on my best reel, "Love and hate relationship"</span></div>
+      <div class="num rv"><b>Asc 2</b><span>Peak Valorant rank, after CODM esports with Sage Esports</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap grid">
+    <div class="arch rv"><img src="photos/youmee-smile.jpg" alt="Aditi smiling at a café, chin on her hand" loading="lazy"></div>
+    <div>
+      <p class="label rv">About me</p>
+      <h2 class="rv">I'm Aditi, a law graduate turning ideas into <em>reels people watch</em> and journeys people finish.</h2>
+      <p class="rv">I studied law, then spent three years in edtech at Jaro Education and Scaler Academy, counselling working professionals and looking after them once they joined. At Jaro I also led a team of four.</p>
+      <p class="rv">Gaming has always been my thing. I played Call of Duty Mobile esports in the girls' lineup of Sage Esports, moved to Valorant on PC two years ago, and peaked at Ascendant 2. In late 2025 I started posting Valorant reels about the small moments every player knows. They reached 5.2M views, and MSI, Medal and Lethal Black asked me to make reels for them.</p>
+      <div class="facts rv">
+        <div><span>Based in</span>Bengaluru, open to remote</div>
+        <div><span>Languages</span>English, Hindi, Bengali</div>
+        <div><span>Looking for</span>Content, social media and program roles</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap work-head">
+    <div>
+      <p class="label">Selected work</p>
+      <h2>Things I've made, <em>and run</em></h2>
+    </div>
+    <div style="display:flex;align-items:center;gap:1rem">
+      <span class="counter" id="counter">01 / 13</span>
+      <span class="arrows"><button type="button" id="prev" aria-label="Previous">←</button><button type="button" id="next" aria-label="Next">→</button></span>
+    </div>
+  </div>
+  <div class="track" id="track">
+    <div class="card"><video src="video/reel-2-2m.mp4" poster="img/reel-2-2m.jpg" muted loop playsinline preload="none"></video><button class="play" type="button" aria-label="Play with sound">♪</button><div class="cap"><p class="label">Viral reel · 2.2M views</p><h3>Love and hate relationship</h3></div></div>
+    <div class="card"><video src="video/reel-chair.mp4" poster="img/reel-chair.jpg" muted loop playsinline preload="none"></video><button class="play" type="button" aria-label="Play with sound">♪</button><div class="cap"><p class="label">Viral reel · 1.6M views</p><h3>Best gaming chair</h3></div></div>
+    <div class="card"><video src="video/medal.mp4" poster="img/medal.jpg" muted loop playsinline preload="none"></video><button class="play" type="button" aria-label="Play with sound">♪</button><div class="cap"><p class="label">Paid · Medal · 25.4K views</p><h3>Medal partnership</h3></div></div>
+    <div class="card"><video src="video/msi.mp4" poster="img/msi.jpg" muted loop playsinline preload="none"></video><button class="play" type="button" aria-label="Play with sound">♪</button><div class="cap"><p class="label">Paid · MSI India · 14.9K views</p><h3>Gaming gear unboxing</h3></div></div>
+    <a class="card" href="https://www.instagram.com/reel/DbIU90hTrwA/"><img src="img/lethal-black.jpg" alt="" loading="lazy"><div class="cap"><p class="label">Lethal Black · Havoc 75%</p><h3>"I put my face on my keyboard"</h3></div></a>
+    <a class="card text" href="work/creator-growth.html"><div><p class="label">Case study · Content</p><h3>From 5K to 2.2M views in six months</h3><p>What changed when I switched from lifestyle reels to Valorant moments, and what 35 reels of data taught me.</p></div><span class="go">Read the story →</span></a>
+    <a class="card text" href="work/brand-deals.html"><div><p class="label">Case study · Brands</p><h3>Brand reels for MSI, Medal and Lethal Black</h3><p>What each brand wanted, what I made, how it did, and how I run a deal now.</p></div><span class="go">Read the story →</span></a>
+    <a class="card text" href="work/analytics.html"><div><p class="label">Data</p><h3>My Instagram dashboard</h3><p>Every reel's views, likes and comments, and the three patterns that decide what I post next.</p></div><span class="go">Open dashboard →</span></a>
+    <a class="card text" href="work/small-brands.html"><div><p class="label">Social media</p><h3>Posting for nine small businesses</h3><p>How I keep restaurants, cafés and food brands on schedule with one sheet and a simple approval loop.</p></div><span class="go">Read more →</span></a>
+    <a class="card text" href="work/learner-journey.html"><div><p class="label">Programs</p><h3>The learner journey I ran at Scaler</h3><p>Every handoff from first call to first week, and where learners slipped through.</p></div><span class="go">Read more →</span></a>
+    <a class="card text" href="work/quiet-week.html"><div><p class="label">Case study · Programs</p><h3>The quiet week after someone pays</h3><p>The gap between paying and the first class, and a seven-day plan to close it.</p></div><span class="go">Read more →</span></a>
+    <a class="card text" href="work/creator-briefs.html"><div><p class="label">Influencer marketing</p><h3>Influencer deals are priced on the wrong number</h3><p>Why follower count undersells small influencers, and a fairer way to price a reel.</p></div><span class="go">Read more →</span></a>
+    <a class="card text" href="work/student-creators.html"><div><p class="label">Sample plan</p><h3>A 30-day student influencer programme</h3><p>How I'd help an edtech brand grow through students' own reels.</p></div><span class="go">Read more →</span></a>
+  </div>
+</section>
+
+<section class="stack" id="stack">
+  <div class="wrap stack-head">
+    <div>
+      <p class="label">Skills</p>
+      <h2>The stack, <em>in your hands</em></h2>
+    </div>
+    <div class="legend"><div><i style="background:#BCD0FF"></i>Content and social</div><div><i style="background:#1A2257"></i>Programs and people</div><div><i style="background:#7E9BF2"></i>AI and tools</div></div>
+  </div>
+  <div class="pit" id="pit" aria-label="Skills, shown as bubbles you can drag">
+    <span class="pit-hint" aria-hidden="true">DRAG ME</span>
+  </div>
+</section>
+
+<section class="journey" id="journey">
+  <div class="wrap grid">
+    <div class="dialwrap rv" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="dial" id="dial"></div>
+      <div class="year" id="year">2026</div>
+    </div>
+    <div>
+      <p class="label">Journey</p>
+      <h2>Education <em>and experience</em></h2>
+      <div class="stop" id="stop" aria-live="polite"></div>
+      <div class="btns" id="yearbtns" role="tablist" aria-label="Choose a year"></div>
+    </div>
+  </div>
+</section>
+
+<section class="proof" aria-label="Numbers">
+  <div class="wrap grid">
+    <div>
+      <p class="label">Recognition</p>
+      <h2>The numbers, <em>and the proof</em></h2>
+      <div class="big" data-count="2.2" data-suffix="M">2.2M</div>
+      <p class="big-cap">views on one reel, from an account with 1,463 followers</p>
+    </div>
+    <ul class="plist">
+      <li><b>677</b><span>comments on a single reel, "Which one?"</span></li>
+      <li><b>25 / 29</b><span>gaming and brand reels passed 10K views</span></li>
+      <li><b>25.4K</b><span>median views per gaming reel, about five times my lifestyle reels</span></li>
+      <li><b>3</b><span>brands that came to me: MSI India, Medal, Lethal Black</span></li>
+      <li><b>150+</b><span>players in my Discord community</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="ai" aria-label="Built with AI">
+  <div class="wrap grid">
+    <div>
+      <p class="label">Built with AI</p>
+      <h2>BrightSpark OS, <em>and this site</em></h2>
+      <p>I built BrightSpark OS in Google AI Studio across a six-module vibe-coding course, working to a client brief. Each module added a piece, including a Content Studio. I built this website with Claude and host it on GitHub.</p>
+    </div>
+    <ul>
+      <li>Claude and ChatGPT to draft scripts, captions, briefs and follow-ups, which I rewrite in my own voice.</li>
+      <li>ChatGPT images for festive creatives and packaging mockups for small brands.</li>
+      <li>NotebookLM and Gemini to read up on a company before a call.</li>
+      <li>Canva, CapCut and Google Sheets for everything in between.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="label">Contact</p>
+    <h2>Have an idea? <em>Let's build it calmly.</em></h2>
+    <a class="mail" href="mailto:aditisinghrajput400@gmail.com">aditisinghrajput400@gmail.com</a>
     <div class="btns">
-      <a class="btn solid" href="#reels">Watch my reels</a>
-      <a class="btn" href="#work">See my work</a>
+      <a class="btn solid" href="mailto:aditisinghrajput400@gmail.com">Email me</a>
+      <a class="btn" href="https://www.instagram.com/aditii.sr/">Instagram</a>
+      <a class="btn" href="https://www.linkedin.com/in/aditisinghhh">LinkedIn</a>
       <a class="btn" href="Aditi_Singh_Resume_General.pdf">Resume</a>
     </div>
   </div>
-  <div class="collage" aria-hidden="true">
-    <figure class="polaroid c1"><img src="photos/green-cafe.jpg" alt=""><figcaption>coffee first</figcaption></figure>
-    <figure class="polaroid c2"><img src="photos/youmee-smile.jpg" alt=""><figcaption>hi, it's me</figcaption></figure>
-    <figure class="polaroid c3"><img src="photos/mirror-red.jpg" alt=""><figcaption>on set</figcaption></figure>
-  </div>
 </section>
 
-<section id="reels">
-  <h2>Watch my reels</h2>
-  <p>Tap any reel to play it with sound.</p>
-  <div class="reels">
-    <figure class="reel"><video src="video/reel-2-2m.mp4" poster="img/reel-2-2m.jpg" controls playsinline muted loop preload="none"></video><figcaption><b>2.2M views</b><br>Love and hate relationship</figcaption></figure>
-    <figure class="reel"><video src="video/reel-chair.mp4" poster="img/reel-chair.jpg" controls playsinline muted loop preload="none"></video><figcaption><b>1.6M views</b><br>Best gaming chair</figcaption></figure>
-    <figure class="reel"><video src="video/msi.mp4" poster="img/msi.jpg" controls playsinline preload="none"></video><figcaption><b>MSI India</b><br>paid reel, 14.9K views</figcaption></figure>
-    <figure class="reel"><video src="video/medal.mp4" poster="img/medal.jpg" controls playsinline preload="none"></video><figcaption><b>Medal</b><br>paid reel, 25.4K views</figcaption></figure>
-  </div>
-  <figure class="reelbars">
-    <svg viewBox="0 0 1000 220" role="img" aria-label="Bar chart of views for each of my 35 reels in posting order. Lifestyle reels sit around 3K to 7K views; after the switch to Valorant content most reels pass 10K and the best reaches 2.2M."><a href="https://www.instagram.com/p/DQ8v9OFk7G_/"><rect x="0.0" y="177.5" width="21.9" height="42.5" fill="#C9B48A"><title>Nov 2025: 5.6K views, "Lifestyle reel"</title></rect></a><a href="https://www.instagram.com/p/DRB9B3vCFTY/"><rect x="27.9" y="179.4" width="21.9" height="40.6" fill="#C9B48A"><title>Nov 2025: 5.2K views, "Fell in love with my curls"</title></rect></a><a href="https://www.instagram.com/p/DRO8w0wk2ne/"><rect x="55.9" y="192.1" width="21.9" height="27.9" fill="#C9B48A"><title>Nov 2025: 3.1K views, "Tried something new"</title></rect></a><a href="https://www.instagram.com/p/DRfEaHYE6gv/"><rect x="83.8" y="193.3" width="21.9" height="26.7" fill="#C9B48A"><title>25 Nov 2025: 2.9K views, "She works, she glows"</title></rect></a><a href="https://www.instagram.com/p/DRjtg_pE-ot/"><rect x="111.8" y="171.6" width="21.9" height="48.4" fill="#C9B48A"><title>27 Nov 2025: 7.1K views, "Balwant Singh (cat reel)"</title></rect></a><a href="https://www.instagram.com/p/DRokIQLkxN1/"><rect x="139.7" y="175.3" width="21.9" height="44.7" fill="#C9B48A"><title>29 Nov 2025: 6.1K views, "If loyalty had fur"</title></rect></a><a href="https://www.instagram.com/p/DRtsVxakzlG/"><rect x="167.7" y="177.2" width="21.9" height="42.8" fill="#5F7347"><title>1 Dec 2025: 5.7K views, "Plat lobby btw"</title></rect></a><a href="https://www.instagram.com/p/DRyyQNQCKwg/"><rect x="195.6" y="188.5" width="21.9" height="31.5" fill="#C9B48A"><title>2 Dec 2025: 3.6K views, "Can't go wrong with this song"</title></rect></a><a href="https://www.instagram.com/p/DR38a4diE5F/"><rect x="223.6" y="176.9" width="21.9" height="43.1" fill="#5F7347"><title>4 Dec 2025: 5.7K views, "Valorant reel"</title></rect></a><a href="https://www.instagram.com/p/DR4JroeiCLS/"><rect x="251.5" y="121.4" width="21.9" height="98.6" fill="#5F7347"><title>5 Dec 2025: 54.3K views, "Let's duo??"</title></rect></a><a href="https://www.instagram.com/p/DSEyMluCKCh/"><rect x="279.4" y="143.7" width="21.9" height="76.3" fill="#5F7347"><title>9 Dec 2025: 22K views, "Add me to your 5-stack"</title></rect></a><a href="https://www.instagram.com/p/DSCVb4pk4dd/"><rect x="307.4" y="152.0" width="21.9" height="68.0" fill="#5F7347"><title>9 Dec 2025: 15.7K views, "Jinx"</title></rect></a><a href="https://www.instagram.com/p/DSMachIk8wm/"><rect x="335.3" y="139.1" width="21.9" height="80.9" fill="#5F7347"><title>12 Dec 2025: 26.5K views, "Replay system wale zyada better hai"</title></rect></a><a href="https://www.instagram.com/p/DSPFrOpDAsJ/"><rect x="363.3" y="152.2" width="21.9" height="67.8" fill="#5F7347"><title>13 Dec 2025: 15.6K views, "Can I??"</title></rect></a><a href="https://www.instagram.com/p/DSUkq_Ak0it/"><rect x="391.2" y="91.0" width="21.9" height="129.0" fill="#5F7347"><title>16 Dec 2025: 186K views, "Which one?"</title></rect></a><a href="https://www.instagram.com/p/DSWtvPpEwSJ/"><rect x="419.2" y="95.7" width="21.9" height="124.3" fill="#5F7347"><title>16 Dec 2025: 154K views, "Generational wealth, generational skins"</title></rect></a><a href="https://www.instagram.com/p/DSwdKPcE5g8/"><rect x="447.1" y="130.4" width="21.9" height="89.6" fill="#5F7347"><title>26 Dec 2025: 37.7K views, "Chatpata wall??"</title></rect></a><a href="https://www.instagram.com/p/DTPZ5emE1Ok/"><rect x="475.1" y="157.6" width="21.9" height="62.4" fill="#5F7347"><title>7 Jan 2026: 12.5K views, "Valorant reel"</title></rect></a><a href="https://www.instagram.com/p/DTe5aH0E9DW/"><rect x="503.0" y="157.3" width="21.9" height="62.7" fill="#5F7347"><title>13 Jan 2026: 12.7K views, "Ft my teammate"</title></rect></a><a href="https://www.instagram.com/p/DUDLx8Wk3E6/"><rect x="530.9" y="148.5" width="21.9" height="71.5" fill="#5F7347"><title>28 Jan 2026: 18.1K views, "Luck sucks?"</title></rect></a><a href="https://www.instagram.com/p/DUU16uoiGSw/"><rect x="558.9" y="147.2" width="21.9" height="72.8" fill="#5F7347"><title>3 Feb 2026: 19.1K views, "Ace??"</title></rect></a><a href="https://www.instagram.com/p/DX58W1JzvRU/"><rect x="586.8" y="123.5" width="21.9" height="96.5" fill="#5F7347"><title>3 May 2026: 49.8K views, "Bro asked for skin before saying hello"</title></rect></a><a href="https://www.instagram.com/p/DYrKqs_T64-/"><rect x="614.8" y="37.9" width="21.9" height="182.1" fill="#5F7347"><title>23 May 2026: 1.6M views, "Best gaming chair"</title></rect></a><a href="https://www.instagram.com/p/DYwfIO9T4JF/"><rect x="642.7" y="72.8" width="21.9" height="147.2" fill="#5F7347"><title>25 May 2026: 389K views, "Isn't it better this way"</title></rect></a><a href="https://www.instagram.com/p/DY3679hTr-Y/"><rect x="670.7" y="154.7" width="21.9" height="65.3" fill="#5F7347"><title>28 May 2026: 14.1K views, "I mean"</title></rect></a><a href="https://www.instagram.com/p/DY86952zDGp/"><rect x="698.6" y="30.0" width="21.9" height="190.0" fill="#5F7347"><title>29 May 2026: 2.2M views, "Love and hate relationship"</title></rect></a><a href="https://www.instagram.com/p/DZZaWkTT13P/"><rect x="726.6" y="138.8" width="21.9" height="81.2" fill="#5F7347"><title>10 Jun 2026: 26.8K views, "Would we be friends based on my Valorant card?"</title></rect></a><a href="https://www.instagram.com/p/DZjjRtmzkJo/"><rect x="754.5" y="134.8" width="21.9" height="85.2" fill="#5F7347"><title>13 Jun 2026: 31.5K views, "No less than a movie"</title></rect></a><a href="https://www.instagram.com/p/DZwvcIloUZU/"><rect x="782.4" y="110.3" width="21.9" height="109.7" fill="#5F7347"><title>19 Jun 2026: 85K views, "I mean."</title></rect></a><a href="https://www.instagram.com/p/DaZmND4oayQ/"><rect x="810.4" y="165.7" width="21.9" height="54.3" fill="#5F7347"><title>4 Jul 2026: 9K views, "It does bother a little bit"</title></rect></a><a href="https://www.instagram.com/p/DacyPMjT5VB/"><rect x="838.3" y="140.1" width="21.9" height="79.9" fill="#D98B84"><title>6 Jul 2026: 25.4K views, "Medal partnership"</title></rect></a><a href="https://www.instagram.com/p/DbIU90hTrwA/"><rect x="866.3" y="183.7" width="21.9" height="36.3" fill="#D98B84"><title>23 Jul 2026: 4.4K views, "Lethal Black Havoc 75% review"</title></rect></a><a href="https://www.instagram.com/p/DcNqBbJz0VI/"><rect x="894.2" y="122.4" width="21.9" height="97.6" fill="#5F7347"><title>19 Aug 2026: 52.2K views, "Teaching my non-gamer friend Valorant, day 1"</title></rect></a><a href="https://www.instagram.com/p/DdOqWAyT5zZ/"><rect x="922.2" y="149.9" width="21.9" height="70.1" fill="#5F7347"><title>13 Sep 2026: 17.1K views, "What gun should I get an Ace with next?"</title></rect></a><a href="https://www.instagram.com/p/DdiT1hXzJ0T/"><rect x="950.1" y="137.5" width="21.9" height="82.5" fill="#5F7347"><title>20 Sep 2026: 28.3K views, "I got the actual Xenohunter knife"</title></rect></a><a href="https://www.instagram.com/p/De67J-BT7Fl/"><rect x="978.1" y="153.3" width="21.9" height="66.7" fill="#D98B84"><title>25 Oct 2026: 14.9K views, "MSI gaming gear unboxing"</title></rect></a><text x="709.6" y="16" text-anchor="middle" font-family="Nunito, sans-serif" font-size="15" font-weight="800" fill="#2E2A24">2.2M</text><text x="625.7" y="16" text-anchor="middle" font-family="Nunito, sans-serif" font-size="15" font-weight="800" fill="#2E2A24">1.6M</text></svg>
-    <figcaption>Every reel I have posted, in order, by views. Beige bars are my lifestyle reels from November 2025, green bars start the week I switched to Valorant content, and pink bars are brand reels. Tap a bar to open that reel.</figcaption>
-  </figure>
-  <div class="stats">
-    <div class="stat"><b>5.2M</b><span>views across 36 reels</span></div>
-    <div class="stat"><b>2.2M</b><span>views on my best reel</span></div>
-    <div class="stat"><b>100+</b><span>learners I looked after</span></div>
-    <div class="stat"><b>3 years</b><span>in edtech programs</span></div>
-  </div>
-</section>
+<footer><div class="wrap"><span>© 2026 Aditi Singh · Bengaluru</span><span>Instagram numbers as of 23 December 2026</span></div></footer>
 
-<section id="work">
-  <h2>Work</h2>
-  <div class="track">
-    <h3>Content and social media</h3>
-    <ul class="worklist">
-      <li><a href="work/creator-growth.html"><span class="t">From 5K to 2.2M views in six months</span><span class="d">What changed when I stopped making lifestyle reels and started making Valorant ones, and what I learned from 35 reels of data.</span></a></li>
-      <li><a href="work/brand-deals.html"><span class="t">Brand reels for MSI, Medal and Lethal Black</span><span class="d">Three brand reels I made as an influencer: what each brand wanted, what I made, how it performed, and what I'd do differently.</span></a></li>
-      <li><a href="work/small-brands.html"><span class="t">Social media for nine small businesses</span><span class="d">How I keep posts for restaurants, cafés and food brands on schedule with one sheet and a simple approval loop.</span></a></li>
-      <li><a href="work/analytics.html"><span class="t">My Instagram dashboard</span><span class="d">Every reel's views, likes and comments in one place, and the three patterns that decide what I post next.</span></a></li>
-    </ul>
-  </div>
-  <div class="track">
-    <h3>Programs and operations</h3>
-    <ul class="worklist">
-      <li><a href="work/learner-journey.html"><span class="t">The learner journey I ran at Scaler</span><span class="d">From first call to first week: every handoff I owned for the PGP in Business and AI, and where learners slipped through.</span></a></li>
-      <li><a href="work/quiet-week.html"><span class="t">The quiet week after someone pays</span><span class="d">A case study on the gap between a learner paying and their first class, and a seven-day plan to close it.</span></a></li>
-      <li><a href="work/creator-briefs.html"><span class="t">Influencer deals are priced on the wrong number</span><span class="d">Why follower count undersells small influencers, and a one-page brief and pricing method that fixes it.</span></a></li>
-      <li><a href="work/student-creators.html"><span class="t">Sample plan: a 30-day student influencer programme</span><span class="d">How I would run a programme for an edtech brand to grow through students' own reels. A sample, not client work.</span></a></li>
-    </ul>
-  </div>
-  <div class="track">
-    <h3>Built with AI</h3>
-    <div class="two">
-      <div>
-        <h3 style="margin-top:0">BrightSpark OS</h3>
-        <p>An app I built in Google AI Studio across a six-module vibe-coding course, working to a client brief. Each module added a piece, including a Content Studio, and the last one took it to a working first version. I'm happy to show it live on a call.</p>
-      </div>
-      <div>
-        <h3 style="margin-top:0">How I use AI day to day</h3>
-        <ul>
-          <li>Claude and ChatGPT to draft scripts, captions, briefs and follow-up messages, which I then rewrite in my own voice.</li>
-          <li>ChatGPT images for festive creatives and packaging mockups for small brands.</li>
-          <li>NotebookLM and Gemini to read up on a company or topic before a call.</li>
-          <li>Claude to build this website, which I host on GitHub.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+<script>
+(function(){
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav = document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
 
-<section id="about">
-  <div class="two">
-    <div>
-      <h2>About me</h2>
-      <div class="about-photo"><figure class="polaroid"><img src="photos/headshot.jpg" alt="Aditi Singh in a black blazer"><figcaption>Aditi</figcaption></figure></div>
-    </div>
-    <div>
-      <p>I studied law, a BA LLB from Shyambazar Law College in Kolkata, and then chose sales and education over a courtroom. For three years I counselled working professionals on programs at Jaro Education and Scaler Academy. That meant long conversations about careers, and then looking after people once they joined. At Jaro I also led a team of four for six months.</p>
-      <p>I've been a competitive gamer for years. I started on Call of Duty Mobile, where I played esports in the girls' lineup of the clan Sage Esports. For the last two years I've played Valorant on PC, and my peak rank is Ascendant 2.</p>
-      <p>In late 2025 I also started posting Valorant reels about the small, relatable moments every player knows. Brands started writing to me. That is when I realised the part of my work I enjoy most is the part that is half content and half people: understanding an audience, making something for them, and checking what worked.</p>
-      <p>I speak English, Hindi and Bengali, and I work in Excel, Google Workspace, HubSpot, Asana and ClickUp.</p>
-    </div>
-  </div>
-</section>
+// reveal + count up
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(countUp);
+  if(e.target.dataset.count) countUp(e.target);
+  io.unobserve(e.target);
+}),{threshold:.2});
+document.querySelectorAll('.rv,.big').forEach(el=>io.observe(el));
+function countUp(el){
+  if(reduce||el.dataset.done) return; el.dataset.done=1;
+  const to=parseFloat(el.dataset.count), suf=el.dataset.suffix||'', dec=String(to).includes('.')?1:0, t0=performance.now();
+  (function f(t){const k=Math.min(1,(t-t0)/1400), v=to*(1-Math.pow(1-k,3)); el.textContent=v.toFixed(dec)+suf; if(k<1) requestAnimationFrame(f)})(t0);
+}
 
-<section id="life" aria-label="Photos">
-  <h2>A little more of me</h2>
-  <div class="strip">
-    <figure class="polaroid"><img src="photos/green-lights-1.jpg" alt="Aditi under fairy lights"><figcaption>fairy lights</figcaption></figure>
-    <figure class="polaroid"><img src="photos/youmee-side.jpg" alt="Aditi at a café, looking to the side"><figcaption>café days</figcaption></figure>
-    <figure class="polaroid"><img src="photos/yellow-sofa.jpg" alt="Aditi on a yellow sofa"><figcaption>sunday mood</figcaption></figure>
-    <figure class="polaroid"><img src="photos/mirror-store.jpg" alt="Aditi taking a mirror selfie in a toy store"><figcaption>toy store finds</figcaption></figure>
-    <figure class="polaroid"><img src="photos/green-smile.jpg" alt="Aditi smiling in green"><figcaption>green era</figcaption></figure>
-    <figure class="polaroid"><img src="photos/youmee-hair.jpg" alt="Aditi at a café, touching her hair"><figcaption>new reel idea</figcaption></figure>
-    <figure class="polaroid"><img src="photos/selfie-smile.jpg" alt="Aditi smiling in a selfie"><figcaption>good day</figcaption></figure>
-    <figure class="polaroid"><img src="photos/youmee-down.jpg" alt="Aditi at a café, looking down"><figcaption>planning posts</figcaption></figure>
-  </div>
-</section>
+// hero videos only when visible
+const hv=document.querySelectorAll('.float video');
+if(reduce) hv.forEach(v=>{v.removeAttribute('autoplay');v.pause()});
 
-<section id="contact">
-  <h2>Let's talk</h2>
-  <p>The best way to reach me is email.</p>
-  <div class="btns">
-    <a class="btn solid" href="mailto:aditisinghrajput400@gmail.com">aditisinghrajput400@gmail.com</a>
-    <a class="btn" href="https://www.linkedin.com/in/aditisinghhh">LinkedIn</a>
-    <a class="btn" href="https://www.instagram.com/aditii.sr/">Instagram</a>
-    <a class="btn" href="Aditi_Singh_Resume_General.pdf">Resume (PDF)</a>
-  </div>
-</section>
+// carousel
+const track=document.getElementById('track'), cards=[...track.children], counter=document.getElementById('counter');
+counter.textContent='01 / '+String(cards.length).padStart(2,'0');
+function tilt(){
+  const mid=innerWidth/2; let best=0,bd=1e9;
+  cards.forEach((c,i)=>{const r=c.getBoundingClientRect(), d=(r.left+r.width/2-mid)/innerWidth;
+    if(Math.abs(d)<bd){bd=Math.abs(d);best=i}
+    if(!reduce) c.style.transform=`rotateY(${(-d*38).toFixed(2)}deg) scale(${(1-Math.min(Math.abs(d),.6)*.18).toFixed(3)})`;
+    c.style.opacity=(1-Math.min(Math.abs(d),.8)*.55).toFixed(2);
+  });
+  counter.textContent=String(best+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');
+  cards.forEach((c,i)=>{const v=c.querySelector('video'); if(!v) return; if(i===best&&!reduce){v.play().catch(()=>{})} else if(!v.dataset.sound){v.pause()}});
+}
+track.addEventListener('scroll',()=>requestAnimationFrame(tilt),{passive:true}); addEventListener('resize',tilt);
+const step=()=>cards[0].getBoundingClientRect().width+28;
+document.getElementById('next').onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});
+document.getElementById('prev').onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});
+new IntersectionObserver(es=>{if(es[0].isIntersecting) tilt()}).observe(track);
+document.querySelectorAll('.play').forEach(b=>b.onclick=()=>{const v=b.parentElement.querySelector('video');
+  document.querySelectorAll('.card video').forEach(o=>{if(o!==v){o.muted=true;delete o.dataset.sound}});
+  v.muted=!v.muted; v.dataset.sound=v.muted?'':'1'; if(!v.muted){v.currentTime=0;v.play()} b.textContent=v.muted?'♪':'❚❚'});
 
-<footer>Aditi Singh, Bengaluru. Numbers on this site come from my own Instagram, as of 23 December 2026.</footer>
-</div>
+// skill bubbles with simple physics
+const skills=[
+ ['Instagram Reels','c',1.25],['Short-form video','c',1.1],['CapCut','c',.85],['Canva','c',.9],['Content calendars','c',1],['UGC','c',.8],['Brand deals','c',1],['Hooks and captions','c',.95],['Community building','c',1],['Analytics','c',.9],['Valorant','c',.85],
+ ['Learner journeys','p',1.15],['Counselling','p',.95],['Program ops','p',1.05],['Team lead','p',.9],['Onboarding','p',.9],['Stakeholders','p',.95],['English · Hindi · Bengali','p',1.05],
+ ['Claude','g',.9],['ChatGPT','g',.9],['NotebookLM','g',.85],['Google AI Studio','g',1],['Excel','g',.8],['Google Sheets','g',.9],['HubSpot','g',.85],['Asana','g',.75],['ClickUp','g',.8],['GitHub','g',.8]
+];
+const pit=document.getElementById('pit'); let W,H,B=[];
+function sizeIt(){W=pit.clientWidth;H=pit.clientHeight}
+sizeIt();
+const base=Math.max(36,Math.min(78,W/17));
+skills.forEach(([t,k,s],i)=>{const r=base*s; const el=document.createElement('div'); el.className='bub '+k; el.textContent=t;
+  el.style.width=el.style.height=(2*r)+'px'; pit.appendChild(el);
+  B.push({el,r,x:r+Math.random()*(W-2*r),y:-Math.random()*H*1.2-r,vx:(Math.random()-.5)*2,vy:0,drag:false});});
+let started=false;
+function physics(){
+  const g=.45;
+  for(const b of B){ if(b.drag) continue; b.vy+=g; b.vx*=.985; b.vy*=.985; b.x+=b.vx; b.y+=b.vy;
+    if(b.x<b.r){b.x=b.r;b.vx*=-.5} if(b.x>W-b.r){b.x=W-b.r;b.vx*=-.5} if(b.y>H-b.r){b.y=H-b.r;b.vy*=-.35;b.vx*=.9} }
+  for(let it=0;it<3;it++) for(let i=0;i<B.length;i++) for(let j=i+1;j<B.length;j++){const a=B[i],c=B[j];
+    const dx=c.x-a.x, dy=c.y-a.y, d=Math.hypot(dx,dy)||.01, m=a.r+c.r+2; if(d<m){const o=(m-d)/2, nx=dx/d, ny=dy/d;
+      const wa=a.drag?0:1, wc=c.drag?0:1, s=wa+wc||1; a.x-=nx*o*2*wa/s; a.y-=ny*o*2*wa/s; c.x+=nx*o*2*wc/s; c.y+=ny*o*2*wc/s;
+      const rv=(c.vx-a.vx)*nx+(c.vy-a.vy)*ny; if(rv<0){const imp=rv*.6; if(wa){a.vx+=imp*nx;a.vy+=imp*ny} if(wc){c.vx-=imp*nx;c.vy-=imp*ny}}}}
+  for(const b of B){b.x=Math.max(b.r,Math.min(W-b.r,b.x)); b.y=Math.min(H-b.r,b.y)}
+  for(const b of B) b.el.style.transform=`translate(${(b.x-b.r).toFixed(1)}px,${(b.y-b.r).toFixed(1)}px)`;
+  requestAnimationFrame(physics);
+}
+function settle(){ // place statically for reduced motion
+  let x=0,y=H; B.sort((a,b)=>b.r-a.r).forEach(b=>{ if(x+2*b.r>W){x=0;y-=2*base} b.x=x+b.r;b.y=y-b.r;x+=2*b.r+4; b.el.style.transform=`translate(${b.x-b.r}px,${b.y-b.r}px)`;});
+}
+if(reduce) settle(); else new IntersectionObserver(es=>{if(es[0].isIntersecting&&!started){started=true;physics()}},{threshold:.15}).observe(pit);
+addEventListener('resize',sizeIt);
+let cur=null,lx,ly;
+pit.addEventListener('pointerdown',e=>{const el=e.target.closest('.bub'); if(!el) return; cur=B.find(b=>b.el===el); cur.drag=true; el.setPointerCapture(e.pointerId);
+  const r=pit.getBoundingClientRect(); lx=e.clientX-r.left; ly=e.clientY-r.top;});
+pit.addEventListener('pointermove',e=>{if(!cur) return; const r=pit.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+  cur.vx=x-lx; cur.vy=y-ly; cur.x=Math.max(cur.r,Math.min(W-cur.r,x)); cur.y=Math.max(cur.r,Math.min(H-cur.r,y)); lx=x; ly=y; if(reduce) cur.el.style.transform=`translate(${cur.x-cur.r}px,${cur.y-cur.r}px)`;});
+const drop=()=>{if(cur){cur.drag=false;cur=null}}; pit.addEventListener('pointerup',drop); pit.addEventListener('pointercancel',drop);
 
+// journey dial
+const stops=[
+ {y:'Law',t:'BA LLB, then people work',w:'Shyambazar Law College, Kolkata',p:'I studied law, tutored students, and worked in people roles as a People Success Manager and HRBP at Zap India Technologies. It taught me to listen before I advise.'},
+ {y:'2023',t:'Business Development, Jaro Education',w:'July 2023 onwards',p:'Counselled working professionals on online programs, from the first call to enrolment. Later led a team of four as Group Lead.'},
+ {y:'2024',t:'From CODM esports to Valorant',w:'Gaming',p:"Played Call of Duty Mobile esports in the girls' lineup of Sage Esports, then switched to Valorant on PC. I've played it for two years and peaked at Ascendant 2."},
+ {y:'2025',t:'Scaler Academy, and my first Valorant reel',w:'December 2025',p:'Joined Scaler Academy, looking after 100+ learners in the PGP in Business and AI from first call to first week. The same month I posted my first Valorant reel.'},
+ {y:'2026',t:'2.2M views and three brands',w:'This year',p:'A reel reached 2.2M views. Medal and MSI India paid me for reels and Lethal Black sent their keyboard for a review. I also built an app in Google AI Studio and this website with Claude.'}
+];
+const dial=document.getElementById('dial'), yearEl=document.getElementById('year'), stopEl=document.getElementById('stop'), yb=document.getElementById('yearbtns');
+const span=200, startA=-190; // degrees around the ring
+stops.forEach((s,i)=>{
+  const a=(startA+i*(span/(stops.length-1)))*Math.PI/180, R=46;
+  const t=document.createElement('button'); t.type='button'; t.className='tick'; t.textContent=s.y; t.tabIndex=-1;
+  t.style.transform=`translate(-50%,-50%) translate(${Math.cos(a)*R*5.2}%,${Math.sin(a)*R*5.2}%)`;
+  t.style.left=(50+Math.cos(a)*R)+'%'; t.style.top=(50+Math.sin(a)*R)+'%'; t.style.transform='translate(-50%,-50%)';
+  t.onclick=()=>show(i); dial.appendChild(t);
+  const b=document.createElement('button'); b.type='button'; b.className='btn'; b.textContent=s.y; b.setAttribute('role','tab'); b.style.color='#0D1233'; b.style.borderColor='rgba(13,18,51,.3)'; b.onclick=()=>show(i); yb.appendChild(b);
+});
+function show(i){const s=stops[i];
+  const a=startA+i*(span/(stops.length-1)); dial.style.transform=`rotate(${-90-a}deg)`;
+  dial.querySelectorAll('.tick').forEach((t,k)=>{t.classList.toggle('on',k===i); t.style.transform=`translate(-50%,-50%) rotate(${90+a}deg)`});
+  yb.querySelectorAll('.btn').forEach((b,k)=>{b.setAttribute('aria-selected',k===i); b.style.background=k===i?'#0D1233':'transparent'; b.style.color=k===i?'#fff':'#0D1233'});
+  yearEl.textContent=s.y;
+  stopEl.innerHTML=`<p class="where">${s.w}</p><h3>${s.t}</h3><p>${s.p}</p>`;
+}
+show(stops.length-1);
+})();
+</script>
 </body>
 </html>
