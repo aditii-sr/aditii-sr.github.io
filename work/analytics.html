@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My creator dashboard | Aditi Singh</title>
+<meta name="description" content="Aditi Singh's Instagram analytics across 35 reels.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="nav" aria-label="Main">
+  <a class="me" href="../index.html">Aditi Singh</a>
+  <span><a href="../index.html#work">Work</a><a class="hide-sm" href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></span>
+</nav>
+
+<article class="case read">
+  <header class="case-head">
+    <h1>My creator dashboard</h1>
+    <p class="lede">I keep a simple record of every reel so I decide what to make next from numbers, not from mood. These are the public numbers for all 35 reels.</p>
+    <div class="facts"><div><span>Reels</span>35</div><div><span>Total views</span>5.2M</div><div><span>Median, gaming reels</span>25.9K</div><div><span>Median, lifestyle reels</span>5.2K</div></div>
+  </header>
+  
+<h2>Views per reel</h2>
+<p>The scale below is logarithmic: each line up is ten times more views. That makes the jump after December 2025 easy to see without the two biggest reels flattening everything else.</p>
+<div class="chartbox"><canvas id="views" height="320" aria-label="Views per reel in posting order, logarithmic scale"></canvas></div>
+
+<h2>Three patterns I use</h2>
+<h3>1. Topic beats polish</h3>
+<p>Same phone, same editing. Lifestyle reels had a median of 5.2K views; gaming reels have 25.9K. Picking a specific audience did more than any edit.</p>
+<h3>2. Questions get comments</h3>
+<p>The reels with the most comments almost all end on a question.</p>
+<table><thead><tr><th>Reel</th><th class="n">Comments</th><th class="n">Views</th></tr></thead><tbody><tr><td><a href="https://www.instagram.com/p/DSUkq_Ak0it/">Which one?</a></td><td class="n">677</td><td class="n">186K</td></tr><tr><td><a href="https://www.instagram.com/p/DY86952zDGp/">Love and hate relationship</a></td><td class="n">468</td><td class="n">2.2M</td></tr><tr><td><a href="https://www.instagram.com/p/DYrKqs_T64-/">Best gaming chair</a></td><td class="n">360</td><td class="n">1.6M</td></tr><tr><td><a href="https://www.instagram.com/p/DR4JroeiCLS/">Let's duo??</a></td><td class="n">359</td><td class="n">54.3K</td></tr><tr><td><a href="https://www.instagram.com/p/DYwfIO9T4JF/">Isn't it better this way</a></td><td class="n">341</td><td class="n">389K</td></tr></tbody></table>
+<h3>3. Big reels are about feelings, not gameplay</h3>
+<p>My two biggest reels, "Love and hate relationship" and "Best gaming chair", show almost no gameplay. They are about how it feels to be a player. Pure clip reels, like an ace, do well with players but rarely travel further.</p>
+
+<h2>What I'd add with access to a brand's account</h2>
+<ul>
+  <li>Saves and shares per reel, the best early sign that a reel will keep travelling.</li>
+  <li>Follower gain per reel, to see which formats build an audience and which only borrow one.</li>
+  <li>Clicks to a link or code, so content is tied to sign-ups, not just views.</li>
+</ul>
+
+  <a class="back" href="../index.html#work">Back to all work</a>
+</article>
+<footer>Aditi Singh, Bengaluru. Numbers on this site come from my own Instagram, as of 23 December 2026.</footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script>
+const D = {"labels": ["Nov 2025", "Nov 2025", "Nov 2025", "25 Nov 2025", "27 Nov 2025", "29 Nov 2025", "1 Dec 2025", "2 Dec 2025", "4 Dec 2025", "5 Dec 2025", "9 Dec 2025", "9 Dec 2025", "12 Dec 2025", "13 Dec 2025", "16 Dec 2025", "16 Dec 2025", "26 Dec 2025", "7 Jan 2026", "13 Jan 2026", "28 Jan 2026", "3 Feb 2026", "3 May 2026", "23 May 2026", "25 May 2026", "28 May 2026", "29 May 2026", "10 Jun 2026", "13 Jun 2026", "19 Jun 2026", "4 Jul 2026", "6 Jul 2026", "19 Aug 2026", "13 Sep 2026", "20 Sep 2026", "25 Oct 2026"], "views": [5592, 5186, 3101, 2947, 7113, 6123, 5666, 3576, 5737, 54300, 22000, 15700, 26500, 15600, 186000, 154000, 37700, 12500, 12700, 18100, 19100, 49800, 1600000, 389000, 14100, 2200000, 26800, 31500, 85000, 9006, 25400, 52200, 17100, 28300, 14900], "kinds": ["life", "life", "life", "life", "life", "life", "game", "life", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "game", "brand", "game", "game", "game", "brand"], "names": ["Lifestyle reel", "Fell in love with my curls", "Tried something new", "She works, she glows", "Balwant Singh (cat reel)", "If loyalty had fur", "Plat lobby btw", "Can't go wrong with this song", "Valorant reel", "Let's duo??", "Add me to your 5-stack", "Jinx", "Replay system wale zyada better hai", "Can I??", "Which one?", "Generational wealth, generational skins", "Chatpata wall??", "Valorant reel", "Ft my teammate", "Luck sucks?", "Ace??", "Bro asked for skin before saying hello", "Best gaming chair", "Isn't it better this way", "I mean", "Love and hate relationship", "Would we be friends based on my Valorant card?", "No less than a movie", "I mean.", "It does bother a little bit", "Medal partnership", "Teaching my non-gamer friend Valorant, day 1", "What gun should I get an Ace with next?", "I got the actual Xenohunter knife", "MSI gaming gear unboxing"]};
+const colour = k => k === 'life' ? '#8A88B5' : (k === 'brand' ? '#E63950' : '#1C1B33');
+new Chart(document.getElementById('views'), {
+  type: 'bar',
+  data: { labels: D.labels, datasets: [{ data: D.views, backgroundColor: D.kinds.map(colour), borderWidth: 0 }] },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false },
+      tooltip: { callbacks: { title: i => D.names[i[0].dataIndex], label: i => D.labels[i.dataIndex] + ': ' + i.raw.toLocaleString('en-IN') + ' views' } } },
+    scales: {
+      y: { type: 'logarithmic', min: 1000, max: 3000000, grid: { color: '#E6E5EF' },
+            ticks: { callback: v => [1000,10000,100000,1000000].includes(v) ? (v>=1e6 ? v/1e6+'M' : v/1e3+'K') : '', font: { family: 'Bricolage Grotesque' } } },
+      x: { grid: { display: false }, ticks: { maxRotation: 60, autoSkip: true, maxTicksLimit: 12, font: { family: 'Bricolage Grotesque', size: 11 } } }
+    }
+  }
+});
+</script>
+</body>
+</html>
