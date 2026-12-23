@@ -56,7 +56,7 @@ section:first-of-type { border-top: 0; }
 
 /* hero */
 .hero { padding-top: 1.5rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 3rem; align-items: center; }
-.hero .name { font-family: 'Pinyon Script', cursive; font-size: clamp(4rem, 11vw, 8.5rem); line-height: 0.9; margin: 0 0 0.5rem; color: var(--ink); }
+.hero .name { font-family: 'Pinyon Script', cursive; font-size: clamp(4rem, 11vw, 8.5rem); line-height: 1.05; margin: 0 0 1.25rem; color: var(--ink); }
 .hero .role { font-family: 'Courier Prime', monospace; font-size: 1rem; color: var(--sage); margin-bottom: 1.5rem; }
 .lede { font-size: 1.15rem; color: var(--muted); }
 
